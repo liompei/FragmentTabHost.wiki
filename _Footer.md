@@ -89,8 +89,8 @@ public class MainActivity extends AppCompatActivity {
     </android.support.v4.app.FragmentTabHost>
 </LinearLayout>
 
-## Class 标签类
-'public class Tabs {
+## Class 标签类 
+public class Tabs {
     private int title;
     private int icon;
     private Class fragment;
@@ -124,4 +124,31 @@ public class MainActivity extends AppCompatActivity {
     public void setFragment(Class fragment) {
         this.fragment = fragment;
     }
-}'
+}
+
+##不可缺的tabsindicator
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:layout_gravity="center"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:paddingBottom="3dp"
+    android:paddingTop="3dp">
+
+    <ImageView
+        android:id="@+id/tab_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+
+    <TextView
+        android:id="@+id/tab_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="2dp"
+        android:textColor="@color/tab_text_selector" />
+</LinearLayout>
+
+##主要就是这些,还有标签的四个Fragment可以自己定义,如果需要可以下载看一下
